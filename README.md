@@ -53,13 +53,17 @@ Sunday                   836 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-JavaScript               6 mins              █████████████████████████   100.00 % 
+TypeScript               30 mins             ████████░░░░░░░░░░░░░░░░░   33.89 % 
+YAML                     22 mins             ██████░░░░░░░░░░░░░░░░░░░   24.92 % 
+JavaScript               19 mins             █████░░░░░░░░░░░░░░░░░░░░   21.65 % 
+Vue                      12 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.33 % 
+JSON                     4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
 
 🔥 Editors: 
-Neovim                   6 mins              █████████████████████████   100.00 % 
+Neovim                   1 hr 29 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    6 mins              █████████████████████████   100.00 % 
+Linux                    1 hr 29 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
