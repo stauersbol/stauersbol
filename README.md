@@ -55,39 +55,39 @@ Sunday                   836 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-TypeScript               40 mins             ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
-YAML                     37 mins             ██████░░░░░░░░░░░░░░░░░░░   23.17 % 
-JSON                     31 mins             █████░░░░░░░░░░░░░░░░░░░░   19.85 % 
-JavaScript               19 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.28 % 
-Vue                      15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
+Vue                      3 hrs 16 mins       █████████████░░░░░░░░░░░░   53.09 % 
+TypeScript               1 hr 8 mins         █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
+YAML                     37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
+JSON                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
+JavaScript               19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
 
 🔥 Editors: 
-Neovim                   2 hrs 39 mins       █████████████████████████   100.00 % 
-OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Neovim                   5 hrs 31 mins       ██████████████████████░░░   89.75 % 
+OpenCode                 37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
 
 💻 Operating System: 
-Linux                    2 hrs 39 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 mins (6.68%)
+⏱ AI Coding Time: 2 hrs 1 min (32.92%)
 
-✍️ 0 lines written by AI, 40 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 247 lines written by hand (0.0% AI-written)
 
-🔤 163,199 Input Tokens, 24,057 Output Tokens
+🔤 946,402 Input Tokens, 190,970 Output Tokens
 
-💵 $7.80 Estimated AI Cost This Week
+💵 $73.44 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 3 AI Prompts
+🧠 5 AI Sessions, 15 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 369 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📝 Concise Prompter — average 220 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
