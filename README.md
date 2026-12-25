@@ -26,7 +26,7 @@
 <br/>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-3%20hrs%2058%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-4%20hrs%2023%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -55,38 +55,38 @@ Sunday                   836 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-Vue                      3 hrs 16 mins       ██████████░░░░░░░░░░░░░░░   40.88 % 
-TypeScript               2 hrs 30 mins       ████████░░░░░░░░░░░░░░░░░   31.35 % 
-YAML                     51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.68 % 
-JSON                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
-JavaScript               26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+Vue                      3 hrs 14 mins       ████████████░░░░░░░░░░░░░   46.28 % 
+TypeScript               2 hrs 20 mins       ████████░░░░░░░░░░░░░░░░░   33.45 % 
+YAML                     36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+JavaScript               26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
+fish                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
 
 🔥 Editors: 
-Neovim                   6 hrs 54 mins       ██████████████████████░░░   86.22 % 
-OpenCode                 1 hr 6 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+Neovim                   5 hrs 53 mins       █████████████████████░░░░   84.20 % 
+OpenCode                 1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
 
 💻 Operating System: 
-Linux                    8 hrs 1 min         █████████████████████████   100.00 % 
+Linux                    6 hrs 59 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 24 mins (54.92%)
+⏱ AI Coding Time: 4 hrs 12 mins (60.18%)
 
-✍️ 0 lines written by AI, 375 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 360 lines written by hand (0.0% AI-written)
 
-🔤 6,869,905 Input Tokens, 701,246 Output Tokens
+🔤 6,467,280 Input Tokens, 670,604 Output Tokens
 
-💵 $623.40 Estimated AI Cost This Week
+💵 $614.94 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 39 AI Prompts
+🧠 8 AI Sessions, 36 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 249 characters per prompt
+📝 Concise Prompter — average 239 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
