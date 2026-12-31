@@ -55,39 +55,19 @@ Sunday                   836 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Copenhagen
 
 💬 Programming Languages: 
-TypeScript               27 mins             ████████████░░░░░░░░░░░░░   48.01 % 
-YAML                     18 mins             ████████░░░░░░░░░░░░░░░░░   32.08 % 
-Other                    9 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
-Vue                      1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-Neovim                   53 mins             ███████████████████████░░   93.57 % 
-OpenCode                 3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.43 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Linux                    57 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 25 mins (43.88%)
-
-✍️ 0 lines written by AI, 79 lines written by hand (0.0% AI-written)
-
-🔤 2,175,072 Input Tokens, 64,274 Output Tokens
-
-💵 $132.10 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 3 AI Prompts
-
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 295 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
